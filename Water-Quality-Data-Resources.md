@@ -10,3 +10,8 @@
 
 [Water quality guidelines used by each province and territory](https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/water-quality-canadian-rivers.html#AnnexB)
 
+[Freshwater quality monitoring: online data](https://www.canada.ca/en/environment-climate-change/services/freshwater-quality-monitoring/online-data.html)
+
+[WWF - Watershed Reports](http://watershedreports.wwf.ca/page/references/#canada/by/threat-overall/profile/?page=references)
+
+[New Brunswick Surface Water Monitoring Network Stations](https://www.elgegl.gnb.ca/WaterNB-NBEau/en/SamplingLocation/Index)
