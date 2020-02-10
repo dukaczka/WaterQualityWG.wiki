@@ -3,6 +3,8 @@
 
 
 [Government of Alberta](https://www.alberta.ca/surface-water-quality-data.aspx)  Surface water quality data
+* [Guide to Surface water collection](https://www.alberta.ca/assets/documents/ep-guide-surface-water-quality-data-online-tools.pdf)
+
 
 [Water Quality in Cdn rivers](https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/water-quality-canadian-rivers.html#DSM)
 
