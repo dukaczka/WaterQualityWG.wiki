@@ -15,3 +15,8 @@
 [WWF - Watershed Reports](http://watershedreports.wwf.ca/page/references/#canada/by/threat-overall/profile/?page=references)
 
 [New Brunswick Surface Water Monitoring Network Stations](https://www.elgegl.gnb.ca/WaterNB-NBEau/en/SamplingLocation/Index)
+
+
+Collection Methodology:
+
+[USGS:  National Field Manual for the Collection of Water-Quality Data (NFM)](https://www.usgs.gov/mission-areas/water-resources/science/national-field-manual-collection-water-quality-data-nfm?qt-science_center_objects=0#qt-science_center_objects)
